@@ -25,6 +25,8 @@ The objective is to understand sales performance, customer purchasing behavior, 
 - Valid Sales Records: 524,878
 - Currency: GBP (£)
 
+**Dataset Source:** [UCI Machine Learning Repository – Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
+
 ## Project Workflow
 
 ### 1. Database Setup
@@ -126,6 +128,20 @@ Customer segments dynamically update based on the selected dashboard filters.
 | Online_Retail_Dashboard.pbix | Interactive Power BI dashboard |
 | Online_Retail_Dashboard.png | Dashboard screenshot |
 | README.md | Project documentation |
+
+## How to Run This Project
+
+1. Download the Online Retail dataset.
+2. Open MySQL Workbench.
+3. Execute the SQL scripts in the following order:
+   - 01_database_setup.sql
+   - 02_data_exploration.sql
+   - 03_data_cleaning.sql
+   - 04_business_analysis.sql
+4. Import the dataset during database setup and adjust file paths if required.
+5. Open Online_Retail_Dashboard.pbix in Power BI Desktop.
+6. Update the data source connection if required.
+7. Explore the dashboard using interactive slicers.
 
 ## Analysis Notes
 
